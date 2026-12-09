@@ -1,4 +1,4 @@
-# ☕ CLIENTE FIEL — Programa de fidelización para cafetería (Huánuco, Perú)
+# ☕ CLIENTE FIEL — Dolce Coffe
 
 *Cada compra suma, cada visita tiene recompensa.* CRM web con clientes, productos, compras, puntos (S/ 10 = 1 punto con saldo acumulable), recompensas y canjes, historial, reportes y configuración.
 
